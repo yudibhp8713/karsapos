@@ -38,8 +38,7 @@ export default function ReportsPage() {
   // Data untuk grafik
   const groupByDate = () => {
     const grouped: Record<string, number> = {};
-    sales.forEach(sale
- => {
+    sales.forEach(sale => {
       const date = new Date(sale.date).toLocaleDateString('id-ID', {
         day: '2-digit',
         month: '2-digit'
