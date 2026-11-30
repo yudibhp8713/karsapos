@@ -117,8 +117,7 @@ export default function CashierPage() {
           </div>
 
           {filteredProducts.length === 0 ? (
-            <div className="text-center py
-          className="text-center py-12 text-gray-500">
+            <div className="text-center py-12 text-gray-500">
               Belum ada produk. Tambahkan produk dulu di menu Produk.
             </div>
           ) : (
